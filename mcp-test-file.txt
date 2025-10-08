@@ -1,0 +1,4 @@
+这是通过 MCP 推送的测试文件
+创建时间: 2025-10-08
+MCP 功能测试
+GitHub 仓库: claude-mcp-test
