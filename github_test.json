@@ -1,0 +1,14 @@
+{
+  "test_name": "GitHub MCP Integration Test",
+  "created_at": "2025-10-08 21:45:30",
+  "author": "zhanghui-alt",
+  "repository": "claude-mcp-test",
+  "status": "testing",
+  "operations": [
+    "create_file",
+    "commit_changes",
+    "push_to_remote",
+    "pull_from_remote",
+    "update_file"
+  ]
+}
